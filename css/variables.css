@@ -1,0 +1,13 @@
+:root {
+  --dark: #17130f;
+  --dark2: #241b13;
+  --gold: #c49a45;
+  --gold2: #e0bb6c;
+  --beige: #f4efe5;
+  --ivory: #fffdf7;
+  --brown: #78644a;
+  --line: #e3d8bf;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --sans: "Inter", system-ui, sans-serif;
+  --nav: 66px;
+}

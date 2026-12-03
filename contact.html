@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Contact | Grand Egyptian Museum</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/contact.css">
+</head>
+<body data-page="contact">
+<div id="progress"></div>
+<header id="site-nav"></header>
+<main>
+  <section class="banner">
+    <div class="wrap"><h1>Contact Us</h1><p class="crumb"><a href="index.html">Home</a><i>/</i>Contact</p></div>
+  </section>
+  <section class="sec"><div class="wrap"><div class="contact">
+    <div class="c-info">
+      <h2>Get in Touch</h2>
+      <p style="margin:0;color:#cdbf9f">Questions about visiting or about this project? Send us a message.</p>
+      <div class="pic"><img src="assets/images/statue-gallery.jpg" alt="" loading="lazy"></div>
+      <div class="c-item"><svg viewBox="0 0 24 24"><path d="M12 22s7-6.2 7-12a7 7 0 1 0-14 0c0 5.8 7 12 7 12Z"/><circle cx="12" cy="10" r="2.5"/></svg><div><b>Location</b><a href="https://www.google.com/maps/search/Grand+Egyptian+Museum" target="_blank" rel="noopener">Grand Egyptian Museum, Giza, Egypt</a></div></div>
+      <div class="c-item"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c-4 4-4 14 0 18M12 3c4 4 4 14 0 18"/></svg><div><b>Official website</b><a href="https://gem.eg/" target="_blank" rel="noopener">gem.eg</a></div></div>
+    </div>
+    <div class="c-form">
+      <h2>Send Us a Message</h2>
+      <form id="cf" novalidate>
+        <div class="field"><label for="c-name">Full name</label><input id="c-name" autocomplete="name"><div class="err"></div></div>
+        <div class="field"><label for="c-email">Email address</label><input id="c-email" type="email" autocomplete="email"><div class="err"></div></div>
+        <div class="field"><label for="c-sub">Subject</label><input id="c-sub"><div class="err"></div></div>
+        <div class="field"><label for="c-msg">Message</label><textarea id="c-msg"></textarea><div class="err"></div></div>
+        <button class="btn" type="submit">Send Message</button><div id="cmsg"></div>
+      </form>
+    </div>
+  </div></div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/main.js"></script>
+<script src="js/contact.js"></script>
+</body>
+</html>

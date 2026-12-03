@@ -1,0 +1,114 @@
+#site-nav {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  background: var(--dark);
+  border-bottom: 1px solid var(--gold);
+  color: var(--beige);
+}
+#site-nav .wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: var(--nav);
+}
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font: 700 1.45rem var(--serif);
+  letter-spacing: 0.12em;
+  color: var(--gold);
+  text-decoration: none;
+}
+.logo:before {
+  content: "";
+  width: 13px;
+  height: 13px;
+  border: 1.5px solid var(--gold);
+  transform: rotate(45deg);
+}
+.links {
+  display: flex;
+  gap: 26px;
+  align-items: center;
+}
+.links a {
+  text-decoration: none;
+  font-size: 0.88rem;
+  opacity: 0.8;
+  transition: 0.3s;
+  padding: 4px 0;
+  border-bottom: 1px solid transparent;
+}
+.links a:hover,
+.links a.on {
+  opacity: 1;
+  color: var(--gold);
+}
+.links a.on {
+  border-color: var(--gold);
+}
+.links .btn {
+  opacity: 1;
+  color: var(--dark);
+  padding: 8px 16px;
+  border: 1px solid var(--gold);
+}
+.links .btn:hover {
+  color: var(--dark);
+}
+#burger {
+  display: none;
+  background: none;
+  border: 0;
+  color: var(--gold);
+  font-size: 1.8rem;
+  cursor: pointer;
+}
+@media (max-width: 820px) {
+  #burger {
+    display: block;
+  }
+  .links {
+    display: none;
+    position: absolute;
+    top: var(--nav);
+    left: 0;
+    right: 0;
+    background: var(--dark);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 22px 26px;
+    gap: 16px;
+    border-bottom: 1px solid var(--gold);
+  }
+  .links.open {
+    display: flex;
+  }
+}
+#top {
+  position: fixed;
+  right: 20px;
+  bottom: 20px;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--gold);
+  background: var(--dark);
+  color: var(--gold);
+  font-size: 1.2rem;
+  cursor: pointer;
+  opacity: 0;
+  pointer-events: none;
+  transition: 0.3s;
+  z-index: 90;
+}
+#top.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+#top:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
