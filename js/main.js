@@ -1,5 +1,5 @@
 /* Navbar, footer, progress bar, reveal, intro */
-const MAIN = [["index","Home"],["about","About"],["collections","Collections"],["timeline","Timeline"]];
+const MAIN = [["index","Home"],["about","About"],["collections","Collections"]];
 const END = [["booking","Booking"],["contact","Contact"]];
 const current = document.body.dataset.page;
 const link = ([f, n]) => `<a href="${f}.html"${f === current ? ' class="on"' : ""}>${n}</a>`;
