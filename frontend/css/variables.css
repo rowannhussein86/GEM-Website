@@ -1,0 +1,63 @@
+:root {
+  /* Brand palette: the same in both themes */
+  --dark: #1c1b19;
+  --dark2: #26241f;
+  --gold: #d4952a;
+  --gold2: #fea500;
+  --beige: #f5f1e8;
+  --ivory: #fffdf7;
+
+  /* Theme colours (light is the default) */
+  --bg: #f7f5f0;
+  --surface: #ffffff;
+  --text: var(--dark);
+  --brown: #6f6045; /* secondary text */
+  --line: #e3d8bf;
+  --hover: #f1e4c5;
+  --th-bg: #f1e8d3;
+  --field: #fff;
+  --field-text: #000;
+  --field-line: #cdbf9f;
+  --danger: #b3261e;
+  --ok-bg: #e9f3e3;
+  --ok-line: #7aa56a;
+  --warn-bg: #fff3cd;
+  --warn-line: #e0c36a;
+  --bad-bg: #fbe9e7;
+  --on-gold-hover: currentColor;
+  --shadow: #0001;
+  --shadow-lg: #0002;
+  --shadow-img: #0003;
+
+  --serif: "Cormorant Garamond", Georgia, serif;
+  --display: "DM Serif Display", "Cormorant Garamond", Georgia, serif;
+  --body: "Manrope", "Inter", system-ui, sans-serif;
+  --sans: "Inter", system-ui, sans-serif;
+  --nav: 76px;
+}
+
+/* Screen only, so printed tickets stay light */
+@media screen {
+  :root[data-theme="dark"] {
+    --bg: #23262d;
+    --surface: #2d3038;
+    --text: #eeeae0;
+    --brown: #c5bba3;
+    --line: #454953;
+    --hover: #3a3d44;
+    --th-bg: #31343b;
+    --field: #1c1e23;
+    --field-text: #f1e9d8;
+    --field-line: #6b6f7a;
+    --danger: #ff9b8f;
+    --ok-bg: #24331f;
+    --ok-line: #5f8a51;
+    --warn-bg: #3b3017;
+    --warn-line: #8a7131;
+    --bad-bg: #42231f;
+    --on-gold-hover: var(--dark);
+    --shadow: #0006;
+    --shadow-lg: #0008;
+    --shadow-img: #0008;
+  }
+}

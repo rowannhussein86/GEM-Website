@@ -1,0 +1,143 @@
+/* Opening video: original design from the video version of the project */
+#intro {
+  --gold: #c49a45;
+  --gold2: #e0bb6c;
+  --dark: #17130f;
+  --beige: #f4efe5;
+  --serif: "Cormorant Garamond", Georgia, serif;
+  font-family: "Inter", system-ui, sans-serif;
+}
+#intro {
+  position: fixed;
+  inset: 0;
+  z-index: 400;
+  background: #000;
+  color: var(--beige);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  transition: opacity 1s;
+}
+#intro[hidden] {
+  display: none;
+}
+#iv,
+#ie,
+#shade {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0;
+  transition: opacity 1.4s;
+}
+#ie {
+  background: center 60% / cover;
+  transition:
+    opacity 1.6s,
+    transform 8s;
+}
+#ie.show {
+  transform: scale(1.07);
+}
+#iv.show,
+#ie.show {
+  opacity: 1;
+}
+#shade {
+  background: linear-gradient(#0006, #000c);
+}
+#intro .scene {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 1.2s;
+  padding: 20px;
+  pointer-events: none;
+}
+#intro .scene.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+.glow {
+  position: absolute;
+  width: 60vmin;
+  height: 60vmin;
+  border-radius: 50%;
+  background: radial-gradient(circle, #c49a4577, transparent 65%);
+}
+.emblem {
+  width: 70px;
+  height: 70px;
+  border: 2px solid var(--gold);
+  transform: rotate(45deg);
+  margin-bottom: 44px;
+  position: relative;
+}
+.intro-logo {
+  position: relative;
+  font: 700 3rem var(--serif);
+  letter-spacing: 0.3em;
+  color: var(--gold);
+  margin: 0;
+}
+#intro h2 {
+  color: var(--gold);
+  letter-spacing: 0.06em;
+  font-size: clamp(2rem, 6vw, 4.2rem);
+}
+.intro-subtitle {
+  letter-spacing: 0.35em;
+  font-size: 0.85rem;
+  color: var(--beige);
+  margin-bottom: 34px;
+}
+#skip {
+  position: absolute;
+  right: 20px;
+  bottom: 20px;
+  z-index: 2;
+}
+#intro .btn {
+  display: inline-block;
+  background: var(--gold);
+  color: var(--dark);
+  border: 1px solid var(--gold);
+  padding: 12px 26px;
+  border-radius: 4px;
+  font: 500 0.8rem var(--sans);
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  text-decoration: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+#intro .btn:hover {
+  background: var(--gold2);
+  transform: translateY(-2px);
+}
+#intro .btn.line {
+  background: transparent;
+  color: var(--gold);
+}
+#intro .btn.line:hover {
+  background: var(--gold);
+  color: var(--dark);
+}
+#intro .btn.small {
+  padding: 8px 16px;
+  font-size: 0.72rem;
+}
+#intro h1, #intro h2 { font-family: var(--serif); font-weight: 600; line-height: 1.1; margin: 0 0 0.5em; }
+#intro p { margin-top: 0; }
+#intro .intro-logo { margin: 0; }
+#intro .intro-subtitle { margin-bottom: 34px; }
+.intro-buttons { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 12px; }
+.intro-seen #intro:not(.playing) { display: none; }
+.intro-on { overflow: hidden; }

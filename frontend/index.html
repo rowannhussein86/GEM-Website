@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="js/theme.js"></script>
+<script>try{if(sessionStorage.getItem("gem_intro"))document.documentElement.classList.add("intro-seen")}catch(e){}</script>
+<title>Home | Grand Egyptian Museum</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500&family=Manrope:wght@400;500;600&family=Playfair+Display:wght@400;500&family=Raleway:wght@300;400;500&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/home.css">
+<link rel="stylesheet" href="css/intro.css">
+</head>
+<body data-page="index" class="home">
+<div id="progress"></div>
+
+<div id="intro" role="dialog" aria-label="Opening animation">
+  <video id="iv" muted playsinline preload="auto" aria-label="Cinematic video of the museum"></video>
+  <div id="ie" role="img" aria-label="Grand Egyptian Museum exterior at dusk"></div>
+  <div id="shade"></div>
+  <div class="scene" id="s1"><div class="glow"></div><div class="emblem"></div><p class="intro-logo">GEM</p></div>
+  <div class="scene" id="s4">
+    <h2>GRAND EGYPTIAN MUSEUM</h2>
+    <p class="intro-subtitle">A JOURNEY THROUGH ANCIENT EGYPT</p>
+    <div class="intro-buttons">
+      <a class="btn" href="collections.html" id="enter">Explore the Museum</a>
+      <a class="btn line" href="booking.html" id="enterb">Book Your Visit</a>
+    </div>
+  </div>
+  <button type="button" class="btn line small" id="skip">Skip intro</button>
+</div>
+
+<section class="hero" id="top-of-page">
+  <img class="hero-img" src="assets/images/gem-exterior.jpg" alt="The Grand Egyptian Museum glowing at dusk beside the pyramids">
+  <div class="hero-shade"></div>
+  <header id="site-nav"></header>
+  <h1>Discover Ancient Egypt &ndash; A Journey Through Time</h1>
+  <p class="hero-sub">Explore The Treasures, Statues And Stories Of The Grand Egyptian Museum.</p>
+  <a class="hero-down" href="#about" aria-label="Scroll to the next section"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 9l7 7 7-7"/></svg></a>
+</section>
+
+<main>
+  <section class="about" id="about">
+    <div class="about-box"><b>5,000</b><span>years<br>of history</span></div>
+    <div class="about-title">
+      <p class="eyebrow-f">About Us</p>
+      <h2>Who We Are: A New Home For Ancient Egypt, Beside Giza</h2>
+    </div>
+    <p class="about-text">The Grand Egyptian Museum stands near the Giza pyramids and brings the treasures of ancient Egypt together under one roof, including the collection of Tutankhamun. Our aim here is to give every visitor a clear and welcoming way to explore Egyptian history, art and belief, from the great statues of the pharaohs to the smallest pieces of royal jewelry. Whether you come for a short visit or a full day, this website helps you discover the collections and plan every step of your journey.</p>
+  </section>
+
+  <section class="cats" aria-label="Collections">
+      <a class="cat" href="collections.html"><img src="assets/images/tutankhamun-mask.jpg" alt="Golden burial mask of Tutankhamun" style="object-position:center 30%"><span>Treasures</span></a>
+      <a class="cat" href="collections.html"><img src="assets/images/ramses-ii.jpg" alt="Colossal statue of Ramesses II" style="object-position:center 20%"><span>Statues</span></a>
+      <a class="cat" href="collections.html"><img src="assets/images/royal-diadem.jpg" alt="Royal diadem" style="object-position:center"><span>Jewelry</span></a>
+      <a class="cat" href="collections.html"><img src="assets/images/funerary-boat.jpg" alt="Funerary boat model" style="object-position:center"><span>Funerary</span></a>
+  </section>
+
+  <section class="services" id="services">
+    <div class="svc-head"><p class="eyebrow-f">Our Services</p><h2>Experience Culture, Convenience, And Care</h2></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a2 2 0 0 0 0 6v3h18v-3a2 2 0 0 1 0-6V6H3v3Z"/><path d="M14 6v12" stroke-dasharray="2 2"/></svg><h3>Tickets</h3><p>Choose a date and visit type on our booking page, then confirm current details on gem.eg.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="7" r="3.2"/><path d="M5 20c0-4 3-6.5 7-6.5s7 2.5 7 6.5M12 13.5V20"/></svg><h3>Guided Tours</h3><p>Many visitors like to follow a guide. Ask the museum about current tour options.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="1"/><path d="M3 15l5-5 4 4 3-3 6 6"/><circle cx="16" cy="8.5" r="1.5"/></svg><h3>Galleries</h3><p>Walk through halls of statues, jewelry, funerary art and royal treasures.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3c-4 0-6.5 2.5-6.5 6.5 0 4 1.5 8 3 10.5h7c1.5-2.500 3-6.5 3-10.5C18.5 5.500 16 3 12 3Z"/><path d="M9 10h1.500M13.500 10H15M12 12v3M10 17h4"/></svg><h3>Tutankhamun</h3><p>Meet the treasures of the young king, including his famous golden mask.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 20h4v-4h4v-4h4V8h6"/><path d="M3 20h18"/></svg><h3>Grand Staircase</h3><p>Climb past monumental statues arranged along the steps of the great hall.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 12h18"/><circle cx="7" cy="12" r="2"/><circle cx="17" cy="12" r="2"/><path d="M7 10V5M17 14v5"/></svg><h3>Timeline</h3><p>Follow the great periods of ancient Egypt and the objects that belong to them.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h16l-1 12H5L4 8Z"/><path d="M9 8V6a3 3 0 0 1 6 0v2"/></svg><h3>Shopping</h3><p>Check gem.eg for current information about museum shops and souvenirs.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3v8M5 3v5a2 2 0 0 0 4 0V3M7 11v10M17 21V3c-2.500 1-3.500 4-3.500 8H17"/></svg><h3>Dining</h3><p>Check gem.eg for current information about places to eat during your visit.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="5" r="2"/><path d="M5 9h14M12 9v5l-3 6M12 14l3 6"/></svg><h3>Accessibility</h3><p>Please check gem.eg for current accessibility information before you visit.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="3" width="16" height="18" rx="2"/><path d="M10 17V8h3.500a2.500 2.500 0 0 1 0 5H10"/></svg><h3>Getting There</h3><p>The museum is in Giza, near the pyramids. See gem.eg for travel details.</p></div>
+      <div class="svc"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.500v.5"/></svg><h3>Visitor Info</h3><p>Opening hours and ticket prices can change, so always confirm them on gem.eg.</p></div>
+  </section>
+
+  <section class="why">
+    <div class="why-img"><img src="assets/images/grand-staircase.jpg" alt="The Grand Staircase lined with ancient statues"><svg class="laurel" viewBox="0 0 60 60" aria-hidden="true"><path d="M30 14l4.200 8.600 9.500 1.400-6.900 6.700 1.600 9.400L30 35.600 21.600 40.100l1.600-9.400-6.900-6.700 9.500-1.400L30 14Z" fill="currentColor"/><path d="M18 46C8 40 5 28 9 16M42 46c10-6 13-18 9-30" fill="none" stroke="currentColor" stroke-width="2.500" stroke-linecap="round"/></svg></div>
+    <div class="why-body">
+      <p class="eyebrow-f">Why Visit Us</p>
+      <h2>Unmatched Treasures, History, And Wonder</h2>
+      <div class="faq" id="faq">
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a0" id="faq-q0"><span>What can I see at the museum?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a" id="faq-a0" role="region" aria-labelledby="faq-q0"><p>The museum presents ancient Egyptian treasures, including the collection of Tutankhamun, royal statues, jewelry and funerary objects. Browse our Collections page for a preview.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a1" id="faq-q1"><span>Where is the museum?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><p>The Grand Egyptian Museum is in Giza, Egypt, near the pyramids.</p></div>
+      </div>
+      <div class="faq-item">
+        <button class="faq-q" type="button" aria-expanded="false" aria-controls="faq-a2" id="faq-q2"><span>Are hours and prices on this site?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a" id="faq-a2" role="region" aria-labelledby="faq-q2"><p>No. This is a student demo, so please check the official website, gem.eg, for current opening hours, prices and visitor rules.</p></div>
+      </div>
+      <div class="faq-item open">
+        <button class="faq-q" type="button" aria-expanded="true" aria-controls="faq-a3" id="faq-q3"><span>How can I book?</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+        <div class="faq-a" id="faq-a3" role="region" aria-labelledby="faq-q3"><p>Open our Book Your Visit page and choose a date and visit type. This is a demo and does not create a real ticket.</p></div>
+      </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="testi" id="testimonials">
+    <div class="testi-head">
+      <div><p class="eyebrow-f">Testimonials</p><h2>What Our Visitors Say</h2></div>
+      <div class="arrows">
+        <button type="button" class="arrow" id="t-prev" aria-label="Previous testimonials"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l-7 7 7 7M5 12h14"/></svg></button>
+        <button type="button" class="arrow" id="t-next" aria-label="Next testimonials"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5l7 7-7 7M19 12H5"/></svg></button>
+      </div>
+    </div>
+    <div class="t-viewport"><div class="t-track" id="t-track"></div></div>
+    <div class="dots" id="t-dots" role="group" aria-label="Choose testimonials"></div>
+  </section>
+
+  <section class="areas" id="areas">
+    <div class="areas-head">
+      <p class="eyebrow-f">Museum Areas</p>
+      <h2>Explore Our Extensive Museum Highlights</h2>
+      <p>Explore the spaces and collections that make the museum special. From the golden entrance hall to the Grand Staircase and the Tutankhamun galleries, there is something to discover around every corner of your visit.</p>
+    </div>
+    <div class="stage" id="stage" aria-roledescription="carousel" aria-label="Museum areas">
+      <button type="button" class="slide s-prev" id="a-prev" aria-label="Previous area"><img alt=""></button>
+      <div class="slide s-cur"><img alt=""></div>
+      <button type="button" class="slide s-next" id="a-next" aria-label="Next area"><img alt=""></button>
+      <h3 class="a-name" id="a-name"></h3>
+      <div class="a-line"><i id="a-mark"></i></div>
+      <p class="a-find">Find<br>Your Gallery</p>
+    </div>
+  </section>
+
+  <section class="cta-wrap">
+    <div class="cta"><p>Plan your visit with ease &mdash; browse our collections and book a date for an unforgettable day at the museum.</p><a class="cta-btn" href="booking.html">Book Your Visit Today</a></div>
+  </section>
+</main>
+
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/home.js"></script>
+<script src="js/intro.js"></script>
+</body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="js/theme.js"></script>
+<meta name="robots" content="noindex">
+<title>Admin | Grand Egyptian Museum</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500&family=Manrope:wght@400;500;600&family=Playfair+Display:wght@400;500&family=Raleway:wght@300;400;500&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body>
+<div class="login" id="login">
+  <button type="button" class="theme-toggle login-toggle" data-theme-toggle></button>
+  <form class="lcard" id="lf" novalidate>
+    <a class="logo" href="index.html" style="justify-content:center">GEM</a>
+    <h2>Admin Panel</h2>
+    <p class="demo">Demo only. Password: <b>admin123</b>. This check runs in the browser and is not real security.</p>
+    <label for="pw">Password</label><input id="pw" type="password" autocomplete="current-password">
+    <div class="err" id="lerr"></div>
+    <button class="btn" type="submit" style="width:100%">Sign in</button>
+    <p style="text-align:center;margin:16px 0 0"><a class="link" href="index.html">&larr; Back to website</a></p>
+  </form>
+</div>
+
+<div class="app" id="app" hidden>
+  <aside class="side">
+    <div class="side-head"><a class="logo" href="index.html">GEM</a><button type="button" class="theme-toggle" data-theme-toggle></button></div><small>ADMIN PANEL</small>
+    <nav id="tabs">
+      <button data-t="overview">Overview</button><button data-t="bookings">Bookings <i id="n-b"></i></button>
+      <button data-t="messages">Messages <i id="n-m"></i></button><button data-t="artifacts">Artifacts</button><button data-t="data">Data</button>
+    </nav>
+    <a class="link" href="index.html">View website &rarr;</a>
+    <button class="btn line small" id="out">Sign out</button>
+  </aside>
+
+  <main class="adm">
+    <section id="t-overview"><h1>Overview</h1>
+      <div class="cards" id="cards"></div>
+      <div class="cols"><div class="box"><h3>Bookings by visit type</h3><div id="bars"></div></div>
+      <div class="box"><h3>Upcoming visits</h3><div id="upc"></div></div></div>
+    </section>
+
+    <section id="t-bookings" hidden><h1>Bookings</h1>
+      <div class="bar"><input id="bq" placeholder="Search name, email or reference" aria-label="Search bookings">
+        <select id="bs" aria-label="Filter by status"><option value="">All statuses</option><option>pending</option><option>confirmed</option><option>cancelled</option></select>
+        <button class="btn small line" id="bcsv">Export CSV</button></div>
+      <div class="scroll"><table><thead><tr><th>Ref</th><th>Visitor</th><th>Date</th><th>Type</th><th>Guests</th><th>Status</th><th></th></tr></thead><tbody id="btab"></tbody></table></div>
+      <p class="empty" id="b-empty" hidden>No bookings yet. Make one from the Booking page, or load sample data from the Data tab.</p>
+    </section>
+
+    <section id="t-messages" hidden><h1>Messages</h1><div id="mlist"></div><p class="empty" id="m-empty" hidden>No messages yet.</p></section>
+
+    <section id="t-artifacts" hidden><h1>Artifacts</h1>
+      <div class="bar"><button class="btn small" id="anew">+ Add artifact</button><span style="color:var(--brown);font-size:.85rem">Changes are saved in MongoDB and appear on the Collections page.</span></div>
+      <form class="box" id="af" hidden novalidate>
+        <h3 id="af-title">New artifact</h3>
+        <div class="fg">
+          <div class="field"><label for="a-name">Name *</label><input id="a-name"></div>
+          <div class="field"><label for="a-cat">Category</label><select id="a-cat"></select></div>
+          <div class="field"><label for="a-period">Period</label><input id="a-period" placeholder="e.g. New Kingdom"></div>
+          <div class="field"><label for="a-img">Image</label><select id="a-img"></select></div>
+          <div class="field"><label for="a-file">...or upload your own</label><input id="a-file" type="file" accept="image/*"></div>
+          <div class="field"><img id="a-prev" alt="Preview" class="prev"></div>
+          <div class="field full"><label for="a-short">Short description *</label><input id="a-short"></div>
+          <div class="field full"><label for="a-desc">Full description *</label><textarea id="a-desc" rows="4"></textarea></div>
+          <div class="field"><label for="a-mat">Material &amp; size</label><input id="a-mat"></div>
+          <div class="field"><label for="a-mean">Why it matters</label><input id="a-mean"></div>
+          <div class="field full"><label for="a-src">Official record link</label><input id="a-src" placeholder="https://gem.eg/..."></div>
+        </div>
+        <div class="err" id="a-err"></div>
+        <div class="row"><button class="btn small" type="submit">Save</button><button class="btn small line" type="button" id="a-cancel">Cancel</button></div>
+      </form>
+      <div class="scroll"><table><thead><tr><th></th><th>Name</th><th>Category</th><th>Period</th><th></th></tr></thead><tbody id="atab"></tbody></table></div>
+    </section>
+
+    <section id="t-data" hidden><h1>Data</h1>
+      <div class="box"><h3>Demo tools</h3><p>Artifacts and bookings are stored in MongoDB through the API. Use these buttons to prepare a demo.</p>
+        <div class="row"><button class="btn small" data-act="seed">Load sample bookings &amp; messages</button>
+        <button class="btn small line" data-act="clr-b">Clear bookings</button><button class="btn small line" data-act="clr-m">Clear messages</button>
+        <button class="btn small line" data-act="reset-a">Restore default artifacts</button></div></div>
+    </section>
+  </main>
+</div>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

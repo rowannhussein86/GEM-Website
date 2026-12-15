@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<script src="js/theme.js"></script>
+<title>Book Your Visit | Grand Egyptian Museum</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=EB+Garamond:wght@400;500&family=Manrope:wght@400;500;600&family=Playfair+Display:wght@400;500&family=Raleway:wght@300;400;500&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/variables.css">
+<link rel="stylesheet" href="css/global.css">
+<link rel="stylesheet" href="css/navbar.css">
+<link rel="stylesheet" href="css/footer.css">
+<link rel="stylesheet" href="css/booking.css">
+<link rel="stylesheet" href="css/theme.css">
+</head>
+<body data-page="booking" class="inner">
+<div id="progress"></div>
+<header id="site-nav"></header>
+<main>
+  <section class="banner" style="--pos:center 62%">
+    <img src="assets/images/gem-exterior.jpg" alt="">
+    <div class="wrap"><h1>Book Your Visit</h1><p class="crumb"><a href="index.html">Home</a><i>/</i>Booking</p></div>
+  </section>
+  <section class="sec"><div class="wrap book">
+    <div class="panel">
+      <h2>Booking Form</h2>
+      <div class="demo"><strong>Project demonstration.</strong> This does not create a real museum ticket.</div>
+      <form id="bf" novalidate><div class="fields">
+        <div class="field full"><label for="b-name">Full name *</label><input id="b-name" autocomplete="name"><div class="err"></div></div>
+        <div class="field"><label for="b-email">Email *</label><input id="b-email" type="email" autocomplete="email"><div class="err"></div></div>
+        <div class="field"><label for="b-phone">Phone *</label><input id="b-phone" type="tel" autocomplete="tel"><div class="err"></div></div>
+        <div class="field"><label for="b-date">Visit date *</label><input id="b-date" type="date"><div class="err"></div></div>
+        <div class="field"><label for="b-count">Number of visitors *</label><input id="b-count" type="number" min="1" max="20" value="1"><div class="err"></div></div>
+        <div class="field full"><label for="b-type">Visit type</label><select id="b-type"><option>General admission</option><option>Guided tour</option><option>School group</option></select></div>
+        <div class="field full"><label for="b-notes">Notes (optional)</label><textarea id="b-notes" rows="3" style="min-height:90px"></textarea></div>
+      </div><button class="btn" type="submit" style="margin-top:12px">Confirm Booking</button></form>
+      <div id="bmsg"></div>
+    </div>
+    <aside class="panel summary" aria-live="polite">
+      <div class="pic"><img src="assets/images/museum-interior.jpg" alt="" loading="lazy"></div>
+      <div class="in"><h3>Booking Summary</h3><dl id="sum"></dl><small>For official hours and ticket prices, please check gem.eg.</small></div>
+    </aside>
+  </div></section>
+</main>
+<footer id="site-footer"></footer>
+<script src="js/data.js"></script>
+<script src="js/api.js"></script>
+<script src="js/main.js"></script>
+<script src="js/booking.js"></script>
+</body>
+</html>
