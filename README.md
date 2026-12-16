@@ -14,8 +14,8 @@ For real tickets and opening hours, see https://gem.eg
 | -------------------------- | ---------- | ------------------------------------------------------------------------------------------------------------------------------- |
 | روان حسين محمد انور        | 2401248430 | Database: Item and Booking models, `data.js` (10 artifacts), `seed.js`; Admin page (add/edit/delete artifacts, manage bookings) |
 | دعاء عبدالستار فريد علواني | 2401248020 | Items API: GET all (with filters), GET one, POST, PUT, DELETE in `server.js`; Timeline page                                     |
-| امير محمد علي              | 2401247889 | Bookings API (GET, POST, PUT, DELETE), error handling (400/404), server setup (`.env`, CORS, static files);                     |
-| زياد سعد حسين              | 2401241522 | Landing page: Figma match (light and dark), theme toggle, home cards loaded from the API                                        |
+| امير محمد علي              | 2401247889 | Landing page: Figma match (light and dark), theme toggle, home cards loaded from the API                                        |
+| زياد سعد حسين              | 2401241522 | Bookings API (GET, POST, PUT, DELETE), error handling (400/404), server setup (`.env`, CORS, static files);                     |
 | محمد مجدي عطيه             | 2401249149 | Collections (listing + search/filter) and Artifact details pages                                                                |
 | محمد مهدي سلمان            | 2401244101 | Booking page form (saves to the second collection), Contact page and About page                                                 |
 
@@ -99,4 +99,3 @@ Landing page (home), shown in light and dark mode.
 ![Dark - Why visit and testimonials](screenshots/11.png)
 
 ![Dark - Museum areas](screenshots/10.png)
-
