@@ -15,7 +15,7 @@ For real tickets and opening hours, see https://gem.eg
 | روان حسين محمد انور        | 2401248430 | Database: Item and Booking models, `data.js` (10 artifacts), `seed.js`; Admin page (add/edit/delete artifacts, manage bookings) |
 | دعاء عبدالستار فريد علواني | 2401248020 | Items API: GET all (with filters), GET one, POST, PUT, DELETE in `server.js`; Timeline page                                     |
 | امير محمد علي              | 2401247889 | Landing page: Figma match (light and dark), theme toggle, home cards loaded from the API                                        |
-| زياد سعد حسين              | 2401241522 | Bookings API (GET, POST, PUT, DELETE), error handling (400/404), server setup (`.env`, CORS, static files);                     |
+| زياد سعد حسين              | 2401241522 | Bookings API (GET, POST, PUT, DELETE), error handling (400/404), server setup (`.env`, CORS, static files)                      |
 | محمد مجدي عطيه             | 2401249149 | Collections (listing + search/filter) and Artifact details pages                                                                |
 | محمد مهدي سلمان            | 2401244101 | Booking page form (saves to the second collection), Contact page and About page                                                 |
 
@@ -24,6 +24,11 @@ For real tickets and opening hours, see https://gem.eg
 - Front-end: HTML, CSS, JavaScript (no framework)
 - Back-end: Node.js, Express
 - Database: MongoDB with Mongoose
+
+## Design reference
+
+The landing page is rebuilt from the Figma template (light and dark themes):
+[Premium Stays Website Template (Figma)](https://www.figma.com/design/dpFwOk41jjWdLqG2iF18lH?node-id=41-2)
 
 ## How to run
 
