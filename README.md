@@ -27,7 +27,8 @@ For real tickets and opening hours, see https://gem.eg
 
 ## Design reference
 
-The landing page is rebuilt from the Figma template (light and dark themes):
+The landing page is rebuilt from the Figma template (light and dark themes) 
+The other pages (collections, artifact details, timeline, booking, contact, about, admin) are our own design.
 [Premium Stays Website Template (Figma)](https://www.figma.com/design/dpFwOk41jjWdLqG2iF18lH?node-id=41-2)
 
 ## How to run
